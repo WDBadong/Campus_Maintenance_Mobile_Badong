@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "65307652271",
+    "project_id": "campusmaintenance-f1b6e",
+    "storage_bucket": "campusmaintenance-f1b6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65307652271:android:0b6bd97c02fee2b78d245a",
+        "android_client_info": {
+          "package_name": "com.example.campusmaintenanceproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDksiWWgQPBdXgiTc5XutIPctKkAz9sf4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
